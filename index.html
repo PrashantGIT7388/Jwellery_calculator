@@ -1,0 +1,79 @@
+
+
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Jewelry Calculator</title>
+
+
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <a href="admin.html">Go to Admin Page</a>
+
+  <div>.</div>
+  <div></div>
+  <div></div>
+  <div></div>
+
+  <h2>Jewelry Price Calculator</h2>
+
+  <label>Metal Type:</label>
+  <select id="metal">
+    <option value="18">18K Gold</option>
+    <option value="20">20K Gold</option>
+    <option value="22">22K Gold</option>
+    <option value="1">Silver</option>
+  </select><br>
+
+  <div id="silverOptions" >
+  <label>Silver Item Type:</label>
+  <select id="silverItemType">
+    <option value="payal">Payal </option>
+    <option value="bichhiya_2ps">Bichhiya - 2 Piece </option>
+    <option value="bichhiya_4ps">Bichhiya - 4 Piece </option>
+    <option value="bichhiya_6ps">Bichhiya - 6 Piece </option>
+  </select><br>
+</div>
+
+  <label>Weight (grams):</label>
+  <input type="number" id="weight"><br>
+
+  <h3 id="result_before_gst"></h3>
+  <h3 id="result_after_gst"></h3>
+
+  <button onclick="calculate()">Calculate</button>
+  <button onclick="addToBillList()" style="background-color: #28a745;">➕ Add to Bill List</button>
+
+  <hr>
+
+  <h3>📋 All Bills</h3>
+  
+
+   <table border="1" style="width: 100%; border-collapse: collapse;">
+    <thead>
+        <tr>
+            <th>Sl No.</th>
+            <th>Date & Time</th>
+            <th>Metal Type</th>
+            <th>Weight (g)</th>
+            <th>Amount (₹)</th>
+            <th>Action</th>
+        </tr>
+    </thead>
+    <tbody id="billTableBody">
+        <tr><td colspan="6" style="text-align: center;">No bills added yet</td></tr>
+    </tbody>
+</table>
+
+
+
+
+  <h2 id="grandTotal" style="color: #c012e2; margin-top: 20px;">💰 Grand Total: ₹0</h2>
+
+  <button onclick="clearAllBills()" style="background-color: #dc3545;">🗑️ Clear All Bills</button>
+
+<script src="script.js"></script>
+</body>
+</html>
